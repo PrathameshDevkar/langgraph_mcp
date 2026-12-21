@@ -1,0 +1,93 @@
+run-1
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf429-73ca-7ac2-b29e-79635745c632' tool_calls=[{'name': 'calculator', 'args': {'a': '4', 'b': '45'}, 'id': '361230e4-9641-41a4-a27d-841adbf8dc44', 'type': 'tool_call'}] tool_call_chunks=[{'name': 'calculator', 'args': '{"a": "4", "b": "45"}', 'id': '361230e4-9641-41a4-a27d-841adbf8dc44', 'index': None, 'type': 'tool_call_chunk'}]content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T07:58:41.7787431Z', 'done': True, 'done_reason': 'stop', 'total_duration': 5794931100, 'load_duration': 267037100, 'prompt_eval_count': 159, 'prompt_eval_duration': 250414400, 'eval_count': 22, 'eval_duration': 5241258100, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf429-73ca-7ac2-b29e-79635745c632' usage_metadata={'input_tokens': 159, 'output_tokens': 22, 'total_tokens': 181}content='' additional_kwargs={} response_metadata={} id='lc_run--019bf429-73ca-7ac2-b29e-79635745c632' chunk_position='last'content='49.0' name='calculator' id='0c0fba6f-3d0e-430a-98f1-57c144c9fe1b' tool_call_id='361230e4-9641-41a4-a27d-841adbf8dc44'content='The' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' answer' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' to' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' the' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' question' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' "' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='what' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' is' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='4' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' +' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='45' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='"' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' is' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='49' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='.' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809'content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T07:58:50.2714642Z', 'done': True, 'done_reason': 'stop', 'total_duration': 8443118900, 'load_duration': 261414900, 'prompt_eval_count': 96, 'prompt_eval_duration': 3152662100, 'eval_count': 19, 'eval_duration': 4996962700, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809' usage_metadata={'input_tokens': 96, 'output_tokens': 19, 'total_tokens': 115}content='' additional_kwargs={} response_metadata={} id='lc_run--019bf429-8aa2-7961-b083-277f6561c809' chunk_position='last'content='{"name": "addition", "parameters": {"a": 4, "b": 45}}' additional_kwargs={} response_metadata={} id='lc_run--019bf42b-240f-7d80-8cef-8028568240ef'
+
+run-2
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:00:39.4486724Z', 'done': True, 'done_reason': 'stop', 'total_duration': 12804337400, 'load_duration': 256029700, 'prompt_eval_count': 159, 'prompt_eval_duration': 7151634500, 'eval_count': 23, 'eval_duration': 5359415300, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf42b-240f-7d80-8cef-8028568240ef' usage_metadata={'input_tokens': 159, 'output_tokens': 23, 'total_tokens': 182}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf42b-240f-7d80-8cef-8028568240ef' chunk_position='last'
+
+run-3
+content='{"name": "addition", "parameters": {"a": 4, "b": 45}}' additional_kwargs={} response_metadata={} id='lc_run--019bf42c-8354-7a00-961e-d9b9427a848b'
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:02:02.4797135Z', 'done': True, 'done_reason': 'stop', 'total_duration': 5909929900, 'load_duration': 256500800, 'prompt_eval_count': 159, 'prompt_eval_duration': 247247700, 'eval_count': 23, 'eval_duration': 5370865800, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf42c-8354-7a00-961e-d9b9427a848b' usage_metadata={'input_tokens': 159, 'output_tokens': 23, 'total_tokens': 182}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf42c-8354-7a00-961e-d9b9427a848b' chunk_position='last'
+
+run-4
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf431-d5b7-7301-ae50-bfb0b22fc07c' tool_calls=[{'name': 'calculator', 'args': {'a': 4, 'b': 45}, 'id': '566edead-c482-4271-864b-eb1812619e75', 'type': 'tool_call'}] tool_call_chunks=[{'name': 'calculator', 'args': '{"a": 4, "b": 45}', 'id': '566edead-c482-4271-864b-eb1812619e75', 'index': None, 'type': 'tool_call_chunk'}]
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:08:10.7623369Z', 'done': True, 'done_reason': 'stop', 'total_duration': 25421232200, 'load_duration': 8800655400, 'prompt_eval_count': 159, 'prompt_eval_duration': 11370138500, 'eval_count': 22, 'eval_duration': 5216100700, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf431-d5b7-7301-ae50-bfb0b22fc07c' usage_metadata={'input_tokens': 159, 'output_tokens': 22, 'total_tokens': 181}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf431-d5b7-7301-ae50-bfb0b22fc07c' chunk_position='last'
+content='49.0' name='calculator' id='d595601c-44b3-4ab4-aaa7-f13f3d6be2e1' tool_call_id='566edead-c482-4271-864b-eb1812619e75'
+content='The' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' answer' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' to' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' the' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' equation' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content='4' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' +' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content='45' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' is' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content='49' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content='.' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734'
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:08:18.3198064Z', 'done': True, 'done_reason': 'stop', 'total_duration': 7496302700, 'load_duration': 273778200, 'prompt_eval_count': 96, 'prompt_eval_duration': 3279044900, 'eval_count': 15, 'eval_duration': 3912430000, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734' usage_metadata={'input_tokens': 96, 'output_tokens': 15, 'total_tokens': 111}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf432-3946-7c13-a744-bd5c78512734' chunk_position='last'
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf441-3e90-7250-ad36-72ef639b3cf6' tool_calls=[{'name': 'calculator', 'args': {'a': '4', 'b': '45'}, 'id': '7ee636b3-95fb-460e-aa16-f32cdebd2966', 'type': 'tool_call'}] tool_call_chunks=[{'name': 'calculator', 'args': '{"a": "4", "b": "45"}', 'id': '7ee636b3-95fb-460e-aa16-f32cdebd2966', 'index': None, 'type': 'tool_call_chunk'}]
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:25:00.2361816Z', 'done': True, 'done_reason': 'stop', 'total_duration': 25013660400, 'load_duration': 8962971400, 'prompt_eval_count': 159, 'prompt_eval_duration': 10776643100, 'eval_count': 22, 'eval_duration': 5237032900, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf441-3e90-7250-ad36-72ef639b3cf6' usage_metadata={'input_tokens': 159, 'output_tokens': 22, 'total_tokens': 181}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf441-3e90-7250-ad36-72ef639b3cf6' chunk_position='last'
+content='49.0' name='calculator' id='e23b330d-aea7-435b-9054-1b9711efc743' tool_call_id='7ee636b3-95fb-460e-aa16-f32cdebd2966'
+content='The' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' result' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' of' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' the' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' calculation' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content='4' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' +' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content='45' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' is' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content='49' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content='.' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062'
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:25:07.278147Z', 'done': True, 'done_reason': 'stop', 'total_duration': 6985454000, 'load_duration': 259566400, 'prompt_eval_count': 96, 'prompt_eval_duration': 3002840900, 'eval_count': 15, 'eval_duration': 3697464300, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062' usage_metadata={'input_tokens': 96, 'output_tokens': 15, 'total_tokens': 111}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf441-a083-79a2-8c01-8095b84de062' chunk_position='last'
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf442-9a00-79c1-aaf7-02a786961eb9' tool_calls=[{'name': 'calculator', 'args': {'a': '4', 'b': '45'}, 'id': 'caeab62a-7967-485c-8b32-66fa91085291', 'type': 'tool_call'}] tool_call_chunks=[{'name': 'calculator', 'args': '{"a": "4", "b": "45"}', 'id': 'caeab62a-7967-485c-8b32-66fa91085291', 'index': None, 'type': 'tool_call_chunk'}]
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:26:16.836754Z', 'done': True, 'done_reason': 'stop', 'total_duration': 12670787200, 'load_duration': 263024800, 'prompt_eval_count': 159, 'prompt_eval_duration': 7180746800, 'eval_count': 22, 'eval_duration': 5189620400, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf442-9a00-79c1-aaf7-02a786961eb9' usage_metadata={'input_tokens': 159, 'output_tokens': 22, 'total_tokens': 181}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf442-9a00-79c1-aaf7-02a786961eb9' chunk_position='last'
+content='49.0' name='calculator' id='2c9e298d-5c7d-47fd-b4b6-13cafbfbd50e' tool_call_id='caeab62a-7967-485c-8b32-66fa91085291'
+content='The' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' result' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' of' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' the' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' calculation' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content='4' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' +' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content='45' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' is' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content='49' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content='.' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf'
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:26:23.9393984Z', 'done': True, 'done_reason': 'stop', 'total_duration': 7041330800, 'load_duration': 270073600, 'prompt_eval_count': 96, 'prompt_eval_duration': 3006882400, 'eval_count': 15, 'eval_duration': 3735373400, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf' usage_metadata={'input_tokens': 96, 'output_tokens': 15, 'total_tokens': 111}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf442-cbc0-71e1-b7ce-07611c0a3ddf' chunk_position='last'
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf444-748c-77a2-afa7-5f6cdcc64398' tool_calls=[{'name': 'calculator', 'args': {'a': '4', 'b': '45'}, 'id': '50fbaf96-c89a-4f57-a96c-3dda9171640e', 'type': 'tool_call'}] tool_call_chunks=[{'name': 'calculator', 'args': '{"a": "4", "b": "45"}', 'id': '50fbaf96-c89a-4f57-a96c-3dda9171640e', 'index': None, 'type': 'tool_call_chunk'}]
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:28:18.2599212Z', 'done': True, 'done_reason': 'stop', 'total_duration': 12610240900, 'load_duration': 268491400, 'prompt_eval_count': 159, 'prompt_eval_duration': 7188069900, 'eval_count': 22, 'eval_duration': 5118816600, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf444-748c-77a2-afa7-5f6cdcc64398' usage_metadata={'input_tokens': 159, 'output_tokens': 22, 'total_tokens': 181}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf444-748c-77a2-afa7-5f6cdcc64398' chunk_position='last'
+content='49.0' name='calculator' id='638bf898-b8db-406d-9b64-57c3cd3bea42' tool_call_id='50fbaf96-c89a-4f57-a96c-3dda9171640e'
+content='The' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' result' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' of' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' the' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' calculation' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content='4' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' +' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content='45' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' is' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content=' ' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content='49' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content='.' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1'
+content='' additional_kwargs={} response_metadata={'model': 'llama3.1', 'created_at': '2026-01-25T08:28:25.3259818Z', 'done': True, 'done_reason': 'stop', 'total_duration': 7013934200, 'load_duration': 300271600, 'prompt_eval_count': 96, 'prompt_eval_duration': 3043957100, 'eval_count': 15, 'eval_duration': 3644060400, 'logprobs': None, 'model_name': 'llama3.1', 'model_provider': 'ollama'} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1' usage_metadata={'input_tokens': 96, 'output_tokens': 15, 'total_tokens': 111}
+content='' additional_kwargs={} response_metadata={} id='lc_run--019bf444-a606-7251-bc9c-f709e23014d1' chunk_position='last'
